@@ -10,7 +10,7 @@ from urllib.parse import unquote
 
 
 ROOT = Path(__file__).resolve().parents[1]
-IGNORED_DIRS = {".git", ".idea", "target", "__pycache__"}
+IGNORED_DIRS = {".git", ".idea", "target", "__pycache__", ".workbuddy"}
 LINK_PATTERN = re.compile(r"!?\[[^\]]*\]\(([^)\n]+)\)")
 FENCE_PATTERN = re.compile(r"^\s*(```|~~~)")
 

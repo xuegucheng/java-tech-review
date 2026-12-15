@@ -13,3 +13,6 @@ __pycache__/
 
 # Java / Maven
 target/
+
+# Local agent workspace (对话记忆、临时产物，不进版本库)
+.workbuddy/

@@ -9,7 +9,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-IGNORED_DIRS = {".git", ".idea", "target", "__pycache__"}
+IGNORED_DIRS = {".git", ".idea", "target", "__pycache__", ".workbuddy"}
 FORBIDDEN_PATTERNS = (
     "数据存存储",
     "数据存查询",
